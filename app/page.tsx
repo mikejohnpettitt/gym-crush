@@ -11,13 +11,14 @@ export default function Home() {
   return (
     <>
     <div>Gym Crush</div>
+
     <Link href={`https://hevy.com/oauth/authorize?client_id=
       ${client_id}
       &redirect_uri=
       ${redirect_uri}
       &state=
       ${RANDOM_STRING}
-      `}></Link>
+      `}>Connect</Link>
     </>
   );
 }
